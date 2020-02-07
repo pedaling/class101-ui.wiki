@@ -10,6 +10,7 @@
 git tag -a v0.0.0 -m "Feat: Add Navigation Component"
 git push origin v0.0.0
 
+yarn build
 npm publish
 ```
 
