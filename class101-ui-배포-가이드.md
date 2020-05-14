@@ -35,7 +35,7 @@ npm publish --tag=beta
 - 이 버전은 확인 후 삭제될 수도 있습니다.  
 - git tag는 생략합니다.
 
-(feature branch / v0.0.0-test0)
+(feature branch / v0.0.0-test[n] | v0.0.0-test-[구분되는 feature naming])
 ```
 git pull origin master --rebase
 
