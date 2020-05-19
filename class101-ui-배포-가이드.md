@@ -23,9 +23,6 @@ npm publish
 
 (master / v0.0.0-rc0)
 ```shell
-git tag -a v0.0.0-rc0 -m "Feat: Add Navigation Component"
-git push origin v0.0.0
-
 npm publish --tag=beta
 ```
 
